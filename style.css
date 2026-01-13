@@ -1,0 +1,46 @@
+/* Corps */
+body { margin:0; font-family:'Arial', sans-serif; color:#fff; background:#0d0d0d; scroll-behavior:smooth; }
+a { text-decoration:none; color:#fff; }
+
+/* Navbar */
+header { position:sticky; top:0; z-index:1000; background:#111; padding:15px 30px; box-shadow:0 0 20px #00ffff; }
+.navbar { display:flex; justify-content:space-between; align-items:center; }
+.navbar .logo { font-weight:800; font-size:1.8rem; color:#00ffff; text-shadow: 0 0 10px #00ffff; }
+.navbar ul { list-style:none; display:flex; gap:20px; margin:0; padding:0; }
+.navbar ul li a { padding:8px 12px; transition:0.3s; }
+.navbar ul li a:hover { color:#ff0; text-shadow: 0 0 10px #ff0; }
+.btn-contact { background:#ff0; color:#111; padding:10px 20px; border-radius:50px; animation:pulse 1.5s infinite; font-weight:bold; }
+
+/* Hero */
+.section-hero { position:relative; text-align:center; padding:150px 20px; overflow:hidden; background:#0d0d0d; }
+.hero-bg { position:absolute; top:0; left:0; width:100%; height:100%; background:radial-gradient(circle,#00ffff55,#0d0d0d); animation:bgPulse 5s infinite alternate; z-index:0; }
+.hero-content { position:relative; z-index:1; }
+.section-hero h1 { font-size:3rem; margin-bottom:20px; color:#00ffff; text-shadow:0 0 20px #00ffff,0 0 40px #ff0; }
+.section-hero p { font-size:1.3rem; margin-bottom:30px; color:#fff; }
+.btn-main { background:#ff0; color:#111; padding:15px 30px; border-radius:50px; font-weight:bold; transition:0.3s; text-shadow:0 0 5px #000; }
+.btn-main:hover { transform:scale(1.1); box-shadow:0 0 20px #ff0; }
+
+/* Services */
+.section-services { padding:80px 20px; text-align:center; background:#111; }
+.section-services h2 { font-size:2.5rem; margin-bottom:50px; color:#00ffff; text-shadow:0 0 15px #00ffff; }
+.cards-container { display:flex; justify-content:center; flex-wrap:wrap; gap:30px; }
+.card { background:#222; border-radius:15px; overflow:hidden; box-shadow:0 0 20px #00ffff; width:400px; transition:0.3s; cursor:pointer; }
+.card img { width:100%; height:300px; object-fit:cover; transition:0.5s; filter:brightness(0.9); }
+.card:hover img { transform:scale(1.1) rotate(1deg); filter:brightness(1.1); }
+.card h3 { margin:15px 10px 5px; color:#ff0; font-size:1.8rem; text-shadow:0 0 10px #ff0; }
+.card p { margin:0 10px 15px; font-size:1rem; color:#fff; }
+
+/* Contact */
+.section-contact { padding:60px 20px; background:#0d0d0d; text-align:center; }
+.section-contact h2 { font-size:2.2rem; margin-bottom:20px; color:#00ffff; text-shadow:0 0 10px #00ffff; }
+.section-contact form { display:flex; flex-direction:column; max-width:500px; margin:0 auto; gap:15px; }
+.section-contact input, .section-contact textarea { padding:15px; border-radius:10px; border:none; font-size:1rem; }
+.section-contact button { padding:15px; border:none; border-radius:50px; background:#ff0; color:#111; font-weight:bold; cursor:pointer; font-size:1.1rem; transition:0.3s; animation:pulse 1.5s infinite; }
+.section-contact button:hover { transform:scale(1.05); box-shadow:0 0 20px #ff0; }
+
+/* Footer */
+footer { text-align:center; padding:20px; background:#111; color:#00ffff; margin-top:40px; font-weight:bold; }
+
+/* Animations */
+@keyframes pulse { 0%{transform:scale(1);} 50%{transform:scale(1.1);} 100%{transform:scale(1);} }
+@keyframes bgPulse { 0%{transform:scale(1);} 100%{transform:scale(1.05); opacity:0.8;} }
